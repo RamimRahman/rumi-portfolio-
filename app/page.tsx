@@ -30,7 +30,6 @@ const organisations = [
   { name: "LSBU Energy Advice Centre", image: "/brands/clean/energy-advice.png", tone: "light", fit: "compact" },
   { name: "South Bank Students’ Union", image: "/brands/source/south-bank-students-union.jpg", tone: "dark", fit: "wide" },
   { name: "ZeroDay", image: "/brands/clean/zeroday.png", tone: "light", fit: "wide" },
-  { name: "Domino’s", image: "/brands/source/dominos.webp", tone: "light", fit: "compact" },
   { name: "Encode Club", image: "/brands/clean/encode.png", tone: "light", fit: "wide" },
   { name: "London South Bank University", image: "/brands/clean/lsbu-crest.png", tone: "light", fit: "wide" },
   { name: "LSBU", image: "/brands/source/lsbu-wordmark.png", tone: "dark", fit: "compact" },
@@ -287,7 +286,7 @@ export default function Home() {
               <details className="experience-row" data-accent={item.accent} key={item.slug}>
                 <summary>
                   <span className="experience-marker" data-current={item.status === "Current"} aria-hidden="true">
-                    <Image src={experienceBrand[item.slug]} alt="" width={44} height={44} />
+                    <Image className={item.slug === "encode-hub-scholar" ? "encode-experience-logo" : undefined} src={experienceBrand[item.slug]} alt="" width={44} height={44} />
                   </span>
                   <span className="experience-identity">
                     <span className="experience-title">{experienceLabels[item.slug] || item.role}</span>
@@ -414,7 +413,6 @@ export default function Home() {
               <h3 id="chat-label">Talk or explore</h3>
               <div className="contact-link-grid">
                 <a href="https://wa.me/447342344156" target="_blank" rel="noopener noreferrer"><ContactIcon name="WhatsApp" /><span>WhatsApp</span></a>
-                <a href="tel:+447342344156"><ContactIcon name="Phone" /><span>Call me</span></a>
                 <a href={zoomRequest}><ContactIcon name="Zoom" /><span>Book a call</span></a>
                 <a href="/rumi-rahman-cv.pdf" download><ContactIcon name="Download" /><span>Download CV</span></a>
               </div>

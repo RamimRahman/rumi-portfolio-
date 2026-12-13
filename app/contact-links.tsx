@@ -23,11 +23,7 @@ export function ContactIcon({ name }: { name: string }) {
 
 export const socialLinks = [
   { name: "LinkedIn", href: "https://www.linkedin.com/in/mdrahman56/" },
-  { name: "Facebook", href: "https://www.facebook.com/rumi.rahman056" },
-  { name: "Instagram", href: "https://www.instagram.com/rumi_rahman56/?hl=en" },
   { name: "GitHub", href: "https://github.com/RamimRahman" },
-  { name: "TikTok", href: "https://www.tiktok.com/@fatmoongear?is_from_webapp=1&sender_device=pc" },
-  { name: "Threads", href: "https://www.threads.com/@rumi_rahman56" },
 ];
 
 export const emailLinks = [
